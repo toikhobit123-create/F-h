@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Con Đường Anh Hùng</string>
+    <string name="mordekaiser_level_up_badge">Thăng cấp • Cấp 2</string>
+    <string name="mordekaiser_level_up_lv3_badge">Thăng cấp • Cấp 3</string>
+    <string name="mordekaiser_level_up_skip">Bỏ qua</string>
+    <string name="mordekaiser_level_up_video_desc">Video thăng cấp Mordekaiser cấp 2</string>
+    <string name="mordekaiser_level_up_lv3_video_desc">Video thăng cấp Mordekaiser cấp 3</string>
+</resources>
